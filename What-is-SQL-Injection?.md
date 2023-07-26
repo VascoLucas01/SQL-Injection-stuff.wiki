@@ -7,6 +7,8 @@ In this section I'll cover several topics:
 * How to detect SQL injection vulnerabilities
 * SQL injection in different parts of the query
 * SQL injection examples
+* Second-order SQL injection
+* Examining the database
 
 
 # **What is SQL injection (SQLi)?**
@@ -85,7 +87,15 @@ SQL injection vulnerabilities, attacks, and techniques come in diverse forms, ea
 * **UNION attacks:** Attackers leverage this technique to fetch data from different database tables, combining results to their advantage.
 * **Blind SQL injection:** Here, the attacker controls a query, but the application's responses do not directly reveal the results, making it more challenging to exploit but still potentially dangerous.
 
+# **Second-order SQL injection**
 
+In the case of first-order SQL injection, the application directly takes user input from an HTTP request and includes it in a SQL query without proper safety measures. This unsafe incorporation of user input into the query leads to the vulnerability.
+
+On the other hand, second-order SQL injection (also known as stored SQL injection) occurs when the application initially takes user input from an HTTP request and safely stores it in a database for future use. The vulnerability arises later, during the processing of a different HTTP request, when the application retrieves the stored data from the database and incorporates it into a SQL query without adequate safeguards.
+
+Second-order SQL injection is often found in situations where developers are aware of SQL injection vulnerabilities and take precautions when initially storing the data in the database. Consequently, when processing the data later on, they mistakenly consider it safe because it was previously stored securely. Unfortunately, this assumption leads to the mishandling of the data, creating the unsafe condition.
+
+# **Examining the database**
 
 
 
