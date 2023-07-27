@@ -1,5 +1,13 @@
 # **Introduction**
 
+In this section I'll cover several topics:
+
+* SQL injection UNION attacks
+* Determining the number of columns required in a SQL injection UNION attack
+* Finding columns with a useful data type in a SQL injection UNION attack
+* Using a SQL injection UNION attack to retrieve interesting data
+* Retrieving multiple values within a single column
+
 # **SQL injection UNION attacks**
 
 In cases where an application is susceptible to SQL injection and the query results are incorporated into the application's responses, malicious actors can exploit the SQL injection vulnerability using the UNION keyword. This leads to what is known as a SQL injection UNION attack.
