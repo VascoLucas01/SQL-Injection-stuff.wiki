@@ -40,6 +40,6 @@ You can list tables by querying all_tables:
 ![imagem](https://github.com/VascoLucas01/SQL-Injection-stuff/assets/110473841/59fb1062-aefb-41c3-bb60-fc4a32dc967f)
 
 
-# **EXTRA INFORMATION**
+# **Extra Information**
 
 [cheat-sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet)
