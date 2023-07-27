@@ -1,5 +1,14 @@
 # **Introduction**
 
+In this section I'll cover several topics:
+
+* Examining the database in SQL injection attacks
+* Querying the database type and version
+* Listing the contents of the database
+
+At the end, in "EXTRA INFORMATION" section, I provided a cheat-sheet to consult some useful queries to use in order to perform SQLi.
+
+
 # **Examining the database in SQL injection attacks**
 
 When leveraging SQL injection vulnerabilities, it becomes imperative to acquire specific information about the database. This information encompasses details such as the type and version of the database software, as well as the structure of the database, including its tables and columns.
